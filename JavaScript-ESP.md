@@ -1,5 +1,3 @@
-# JavaScript ESP
-
 ## General Functions
 
 ### ESP.include
