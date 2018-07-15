@@ -6,7 +6,7 @@
 Use this function to include other JavaScripts into your main JS file.
 
 Syntax:
-`ESP.include("_js_identifier_")`
+`ESP.include("js_identifier")`
 
 * _js_identifier_ is the identifier that you used to create the JavaScript file in esphome.app site.
 
@@ -24,7 +24,7 @@ Syntax:
 Connect to web and get contents. It's equal to use Ajax on JavaScript.
 
 Syntax:
-`ESP.httpGET(_url_, _onCompleteCallback_)`
+`ESP.httpGET(url, onCompleteCallback)`
 
 * _url_ is the full address of the page or API address on your device.
 * _onCompleteCallback_ is the callback that will be called when finished. General form of the callback is: `function(isSuccess, resultString){}` where isSuccess is boolean value indicating that connection was successful and resultString is the returned value of the http connection.
@@ -36,7 +36,7 @@ ESP.httpGET returns a session_id that can be used to cancel the connection if ne
 Cancels a connection that is not yet complete.
 
 Syntax:
-`ESP.httpCancel(_session_id_)`
+`ESP.httpCancel(session_id)`
 
 * _session_id_ is the return value of the ESP.httpGET or ESP.httpPOST functions.
 
@@ -48,7 +48,7 @@ Syntax:
 Updates the contents of a row in app.
 
 Syntax:
-`ESP.updateRow(_row_id_, _property_, _value_)`
+`ESP.updateRow(row_id, property, value)`
 
 * _row_id_ is the id of the row that you defined in esphome.app website.
 * _property_ is the property of the row that you need to update.
@@ -65,7 +65,8 @@ Assume you have a row with my_status_row as ID and type of "Key Value", first li
 ### ESP.onValueChanged
 Get notified if value of the row changed by user. Basically this is used for rows with editable controls like "Key Value Picker".
 
-`ESP.onValueChanged(_row_id_, _callback_)`
+Syntax:
+`ESP.onValueChanged(row_id, callback)`
 
 * _row_id_ is the id of the row that you defined in esphome.app website.
 * _callback_ is the function that will be called when value of a row changed. General form of the _callback_ function is `function(newValue){}` where newValue is the new value of the row.
@@ -75,6 +76,30 @@ Example:
 	ESP.onValueChanged('my_picker_row', function(newValue){
 	    changeOperationMode(newValue);
 	});
+
+### ESP.onRowClicked
+Get notified when a row clicked.
+
+Syntax:
+`ESP.onRowClicked(row_id, callback)`
+
+* _row_id_ is the id of the row that you defined in esphome.app website.
+* _callback_ is the function that will be called when user tapped on the row. General form of the _callback_ function is `function(){}`.
+
+Example:
+
+	ESP.onRowClicked('my_clickable_row', function(){
+	    doSomething();
+	});
+
+
+## Built-in Editor Functions
+
+### ESP.openEditor
+Opens a new page to edit one of your JavaScript or data files.
+
+Syntax:
+`ESP.openEditor(file_id, language)`
 
 
 
