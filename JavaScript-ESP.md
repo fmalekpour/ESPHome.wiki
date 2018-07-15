@@ -99,7 +99,23 @@ Example:
 Opens a new page to edit one of your JavaScript or data files.
 
 Syntax:
-`ESP.openEditor(file_id, language)`
+`ESP.openEditor(file_id)`
 
+* _file_id_ is the identifier that you used to create the JavaScript or data file in esphome.app site.
 
+This function does not return any value.
 
+### ESP.onEditorFileUpdated
+Get notified when file edited in app and saved.
+
+Syntax:
+`ESP.onEditorFileUpdated(file_id, callback)`
+
+* _file_id_ is the identifier that you used to create the JavaScript or data file in esphome.app site.
+* _callback_ is the function that will be called when user saved the file. General form of the _callback_ function is `function(){}`.
+
+Example:
+
+	ESP.onEditorFileUpdated('my_json_data', function(){
+	    doSomething();
+	});
