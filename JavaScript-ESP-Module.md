@@ -8,12 +8,23 @@ Syntax:
 
 * _js_identifier_ is the identifier that you used to create the JavaScript file in esphome.app site.
 
+
 ### ESP.unixTimeStamp
 Returns the current time measured in the number of seconds since the Unix Epoch (January 1 1970 00:00:00 GMT). 
 
 Syntax:
 `ESP.unixTimeStamp()`
 
+
+### ESP.log
+Adds a message to logs.
+
+Syntax:
+`ESP.log(message)`
+
+* _message_ is the message that will be added to log.
+
+Logs can be seen on the app. For compatibility you can also use `console.log(message)` with same effect.
 
 
 ## HTTP Functions
@@ -60,6 +71,7 @@ Assume you have a row with my_status_row as ID and type of "Key Value", first li
 	ESP.updateRow("my_status_row", "key", "Device Status")    
 	ESP.updateRow("my_status_row", "value", "ALL OK")
 
+
 ### ESP.onValueChanged
 Get notified if value of the row changed by user. Basically this is used for rows with editable controls like "Key Value Picker".
 
@@ -74,6 +86,7 @@ Example:
 	ESP.onValueChanged('my_picker_row', function(newValue){
 	    changeOperationMode(newValue);
 	});
+
 
 ### ESP.onRowClicked
 Get notified when a row clicked.
@@ -102,6 +115,7 @@ Syntax:
 * _file_id_ is the identifier that you used to create the JavaScript or data file in esphome.app site.
 
 This function does not return any value.
+
 
 ### ESP.onEditorFileUpdated
 Get notified when file edited in app and saved.
