@@ -58,8 +58,9 @@ This function does not return any value.
 
 Example:
 Assume you have a row with my_status_row as ID and type of "Key Value", first line changes the key part and second line updates the value.
->    ESP.updateRow("my_status_row", "key", "Device Status")    
->    ESP.updateRow("my_status_row", "value", "ALL OK")
+
+	ESP.updateRow("my_status_row", "key", "Device Status")    
+	ESP.updateRow("my_status_row", "value", "ALL OK")
 
 ### ESP.onValueChanged
 Get notified if value of the row changed by user. Basically this is used for rows with editable controls like "Key Value Picker".
@@ -71,9 +72,9 @@ Get notified if value of the row changed by user. Basically this is used for row
 
 Example:
 
->    ESP.onValueChanged('my_picker_row', function(newValue){    
->        changeOperationMode(newValue);    
->    	});    
+	ESP.onValueChanged('my_picker_row', function(newValue){
+	    changeOperationMode(newValue);
+	});
 
 
 
