@@ -57,8 +57,9 @@ Syntax:
 Updates the contents of a row in app.
 
 Syntax:
-`ESP.updateRow(row_id, property, value)`
+`ESP.updateRow(page_id, row_id, property, value)`
 
+* _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 * _row_id_ is the id of the row that you defined in esphome.app website.
 * _property_ is the property of the row that you need to update.
 * _value_ is the value that will be set for that property.
@@ -68,8 +69,8 @@ This function does not return any value.
 Example:
 Assume you have a row with my_status_row as ID and type of "Key Value", first line changes the key part and second line updates the value.
 
-	ESP.updateRow("my_status_row", "key", "Device Status")    
-	ESP.updateRow("my_status_row", "value", "ALL OK")
+	ESP.updateRow("default", "my_status_row", "key", "Device Status")    
+	ESP.updateRow("default", "my_status_row", "value", "ALL OK")
 
 
 ### ESP.onValueChanged
