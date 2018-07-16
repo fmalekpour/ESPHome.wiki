@@ -77,8 +77,9 @@ Assume you have a row with my_status_row as ID and type of "Key Value", first li
 Get notified if value of the row changed by user. Basically this is used for rows with editable controls like "Key Value Picker".
 
 Syntax:
-`ESP.onValueChanged(row_id, callback)`
+`ESP.onValueChanged(page_id, row_id, callback)`
 
+* _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 * _row_id_ is the id of the row that you defined in esphome.app website.
 * _callback_ is the function that will be called when value of a row changed. General form of the _callback_ function is `function(newValue){}` where newValue is the new value of the row.
 
@@ -93,8 +94,9 @@ Example:
 Get notified when a row clicked.
 
 Syntax:
-`ESP.onRowClicked(row_id, callback)`
+`ESP.onRowClicked(page_id, row_id, callback)`
 
+* _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 * _row_id_ is the id of the row that you defined in esphome.app website.
 * _callback_ is the function that will be called when user tapped on the row. General form of the _callback_ function is `function(){}`.
 
