@@ -142,9 +142,10 @@ Example:
 Opens another page and push it to navigation controller.
 
 Syntax:
-`ESP.openPage(page_id)`
+`ESP.openPage(page_id, callback)`
 
 * _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
+* _callback_ is the function that will be called when page opened and ready to use. General form of the _callback_ function is `function(){}`.
 
 
 ## User Data Files
