@@ -147,5 +147,29 @@ Syntax:
 * _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 
 
+## User Data Files
+
+### ESP.getUserData
+Fetch contents of a user data file.
+
+Syntax:
+`ESP.getUserData(device_id, file_id, callback)`
+
+* _device_id_ is the id of the device that you created in esphome.app website.
+* _file_id_ is the identifier that you used to create the JavaScript or data file in esphome.app site.
+* _callback_ is the function that will be called when fetch process complete. General form of the _callback_ function is `function(isSuccess, data){}` where _isSuccess_ is a boolean value indicating that operation was successful and data is the contents of the file.
+
+
+### ESP.setUserData
+Fetch contents of a user data file.
+
+Syntax:
+`ESP.setUserData(device_id, file_id, data, callback)`
+
+* _device_id_ is the id of the device that you created in esphome.app website.
+* _file_id_ is the identifier that you used to create the JavaScript or data file in esphome.app site.
+* _data_ is the content of the file that you would like to save.
+* _callback_ is the function that will be called when fetch process complete. General form of the _callback_ function is `function(isSuccess, data){}` where _isSuccess_ is a boolean value indicating that operation was successful and data is the contents of the file.
+
 
 
