@@ -134,3 +134,18 @@ Example:
 	ESP.onEditorFileUpdated('my_json_data', function(){
 	    doSomething();
 	});
+
+
+## Interaction with Pages
+
+### ESP.openPage
+Opens another page and push it to navigation controller.
+
+Syntax:
+`ESP.openPage(page_id)`
+
+* _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
+
+
+
+
