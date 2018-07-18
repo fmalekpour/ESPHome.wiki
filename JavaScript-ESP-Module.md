@@ -81,7 +81,7 @@ Syntax:
 
 * _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 * _row_id_ is the id of the row that you defined in esphome.app website.
-* _callback_ is the function that will be called when value of a row changed. General form of the _callback_ function is `function(newValue){}` where newValue is the new value of the row.
+* _callback_ is the function that will be called when value of a row changed. General form of the _callback_ function is `function(newValue, page_id, row_id){}` where newValue is the new value of the row.
 
 Example:
 
@@ -98,7 +98,7 @@ Syntax:
 
 * _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
 * _row_id_ is the id of the row that you defined in esphome.app website.
-* _callback_ is the function that will be called when user tapped on the row. General form of the _callback_ function is `function(){}`.
+* _callback_ is the function that will be called when user tapped on the row. General form of the _callback_ function is `function(page_id, row_id){}`.
 
 Example:
 
