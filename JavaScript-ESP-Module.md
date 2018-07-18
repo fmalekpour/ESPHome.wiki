@@ -73,6 +73,19 @@ Assume you have a row with my_status_row as ID and type of "Key Value", first li
 	ESP.updateRow("default", "my_status_row", "value", "ALL OK")
 
 
+### ESP.getRowValue
+Get property values of a row.
+
+Syntax:
+`ESP.getRowValue(page_id, row_id, property)`
+
+* _page_id_ is the id of the page that you defined in esphome.app website. First page ID is always "default".
+* _row_id_ is the id of the row that you defined in esphome.app website.
+* _property_ is the property of the row that you need the value of.
+
+This function returns the value of the requested property.
+
+
 ### ESP.onValueChanged
 Get notified if value of the row changed by user. Basically this is used for rows with editable controls like "Key Value Picker".
 
